@@ -1,0 +1,86 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body{
+	background-color:#DCEEFF;
+	font-family: YuMincho, "Yu Mincho", "Hiragino Mincho ProN", "serif";
+}
+h2{
+	text-align: center;
+	margin: auto;
+}
+h4{
+	text-align: center;
+	margin: auto;
+}
+p{
+	text-align: center;
+	margin: 10px auto;
+}
+.img1{
+	width: 150px;
+	display: block;
+    margin: 0 auto;
+}
+/* 4個の箱すべての大きさを350pxにして真ん中に寄せる */
+.image-box, .image-box2, .image-box3, .image-box4 {
+  position: relative;
+  display: block;
+  width: 350px; /* 画像の大きさを変えたいときはここ */
+  margin: 20px auto; /* 縦に20pxの隙間を空けて並べます */
+}
+
+/* 4個の画像すべてを箱にぴったり合わせる */
+.img2, .img3, .img4, .img5 {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 4個の文字の箱すべてを画像の上に浮かせる */
+.profile-text-container, .profile-text-container2, .profile-text-container3, .profile-text-container4 {
+  position: absolute;
+  top: 55%; /* さっき調整した、少し下げた位置（55%） */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 85%;
+  margin: 0;
+}
+/* 画像2と画像3のプロフィール文字の行間をギュッと詰める */
+.profile-text-container2 p,
+.profile-text-container3 p {
+  line-height: 1.1;   /* 💡行の間隔を限界まで狭くします（標準は1.4〜1.6） */
+  margin: 1px 0;      /* 💡上の行と下の行のスキマをほぼゼロ（1px）にします */
+}
+
+/* SNSリンク全体を囲むエリアの設定 */
+.sns-link-area {
+  display: flex;
+  justify-content: center; /* 横方向の真ん中寄せ */
+  flex-wrap: wrap;         /* 横幅がいっぱいになったら自動で折り返す */
+  
+  /* 💡ここがポイント！ */
+  width: 300px;            /* 箱の横幅を「アイコン2個分」の狭さに制限します */
+  margin: 30px auto;       /* 画面の真ん中に配置 */
+  gap: 30px 50px;          /* 【縦の隙間20px】 【横の隙間25px】 */
+}
+
+/* アイコン画像のサイズ（馬鹿でかくならないようにここで調整！） */
+.sns-icon-link img {
+  width: 90px;           /* 💡アイコンの大きさを変えたいときはここを調整 */
+  height: auto;
+}
+
+/* アプリ名の文字のデザイン */
+.sns-name {
+  margin-top: 8px;       /* 画像と文字の間の隙間 */
+  font-size: 13px;       /* 文字の大きさ */
+  color: #333333;        /* 文字の色 */
+  font-weight: bold;     /* 太字 */
+}
+
+.img6{
+	width:100%;
+	height: auto;
+	display: block;
+}
